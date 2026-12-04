@@ -14,6 +14,7 @@ print("directorio actual: ",carpeta_moduls)
 
 if carpeta_moduls.name != "08_moduls":
     carpeta_moduls = carpeta_moduls / "08_moduls"
+    
 if str(carpeta_moduls) not in sys.path:
     sys.path.insert(0, str(carpeta_moduls))
 
