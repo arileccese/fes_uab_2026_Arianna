@@ -97,9 +97,6 @@ mostrar_perfil(nombre= "ari", apelido= "lec", edad= 22)
 # Torna a l'exercici del factorial (while) i del màxim d'una llista (for)
 # i converteix-los en funcions que retornin el resultat.
 
-
-
-
 print("--------------------------------------------------------------")
 
 def descriure_persona(nom: str, edat: int, sexe: str):
@@ -107,5 +104,5 @@ def descriure_persona(nom: str, edat: int, sexe: str):
 
 descriure_persona(1, 25, "gat")
 descriure_persona("marc", 25, "gat")
-descriure_persona("home", "marc", 39)
-descriure_persona(sexe="f", edat=10, nom="ar") #da igual en que orden se pongan las etiquetas, el metodo en el print ya los ordena. 
+descriure_persona("home", "marc", 39) 
+descriure_persona(sexe="f", edat=10, nom="ar") #argumentos por clave.

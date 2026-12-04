@@ -10,7 +10,8 @@ print("\n_____________ex1")
 estudiante = {
     "nombre": "arianna",
     "edad": 22,
-    "asignaturas":["asig1", "asig2", "asig3"]
+    "asignaturas":["asig1", "asig2", "asig3"],
+     "es_estudiant": True
 }
 print(estudiante)
 
@@ -25,10 +26,13 @@ print(estudiante["asignaturas"][1])
 # Exercici 3: Afegir i eliminar
 # Afegeix la clau "grau" a l'estudiant i elimina després la clau "edat" amb del.
 
+
+
 print("\n_____________ex3")
 estudiante["grau"] = "Ing. Telecos"
-del estudiante["edad"]
+estudiante.pop("es_estudiant")
 print(estudiante)
+
 
 
 # Exercici 4: Comprovar claus
@@ -58,3 +62,14 @@ for paraula in paraules:
     else:
         recuento[paraula]=1
 print(recuento)
+
+
+palabras=["ari", "carla", "ari", "salma"]
+repetidas = {}
+
+for i in palabras:
+    if(i in repetidas):
+        repetidas[i]+=1
+    else:
+        repetidas[i] = 1
+print(repetidas)
