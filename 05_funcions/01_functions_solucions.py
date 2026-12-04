@@ -29,6 +29,8 @@ def mitjana(numeros):
 print(mitjana([10, 20, 30, 40, 50]))  # 30.0
 
 # Exercici 4: Suma amb *args
+# no se define un numero exacto de parametro sque entran a la funcion. se escriben los q sean al llamar la funcion y el *args recibe todos.
+
 print("\nExercici 4:")
 def sumar_tot(*args):
   suma = 0

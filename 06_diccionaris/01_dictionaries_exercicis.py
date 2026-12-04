@@ -49,4 +49,12 @@ for parametro, valor in estudiante.items():
 # Donada la llista de paraules:
 # paraules = ["sol", "lluna", "sol", "estrella", "lluna", "sol"]
 # Crea un diccionari que indiqui quantes vegades apareix cada paraula.
-
+print("\n_____________ex6")
+paraules = ["sol", "lluna", "sol", "estrella", "lluna", "sol"]
+recuento = {}
+for paraula in paraules:
+    if paraula in recuento:
+        recuento[paraula] +=1
+    else:
+        recuento[paraula]=1
+print(recuento)
