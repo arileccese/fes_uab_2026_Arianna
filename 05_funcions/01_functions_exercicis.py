@@ -10,13 +10,15 @@ def funcion_prueba(nombre: str, apellido: str, edad: int):
     print(f"Hola, mi nombre: {nombre}, apellido: {apellido}, edad:{edad}")
 
 funcion_prueba("Arianna", "Leccese", 22)
-print("\n\n____________________prueba2")
 
-def funcion_muestra_parametro_y_valor(**kwargs):
+
+print("\n\n_____________________________________________prueba2")
+
+def funcion_muestra_parametro_y_valor(**kwargs): #recibe n cantidad de parametros. *gracias al kwargs permite ampliar o disminuir como queramos los parametros.
     for parametro, valor in kwargs.items():
         print(f"{parametro}: {valor}")
 
-funcion_muestra_parametro_y_valor(nombre = "ari", edad=2, apellido="lec")
+funcion_muestra_parametro_y_valor(nombre = "ari", edad=2, apellido="lec", grado="telecos")
 
 # Exercici 1: Funció de salutació
 # Crea una funció saludar_a(nom, salutacio="Hola") que imprimeixi la salutació seguida del nom.
@@ -95,3 +97,15 @@ mostrar_perfil(nombre= "ari", apelido= "lec", edad= 22)
 # Torna a l'exercici del factorial (while) i del màxim d'una llista (for)
 # i converteix-los en funcions que retornin el resultat.
 
+
+
+
+print("--------------------------------------------------------------")
+
+def descriure_persona(nom: str, edat: int, sexe: str):
+    print(f"Sóc {nom}, tinc {edat} anys i m'identifico com a {sexe}")
+
+descriure_persona(1, 25, "gat")
+descriure_persona("marc", 25, "gat")
+descriure_persona("home", "marc", 39)
+descriure_persona(sexe="f", edat=10, nom="ar") #da igual en que orden se pongan las etiquetas, el metodo en el print ya los ordena. 
