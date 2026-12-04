@@ -1,8 +1,31 @@
 ###
+#
+#
+#
+#
+#
+#
+
+import sys
+from pathlib import Path
+
+carpeta_moduls = Path.cwd()
+print("directorio actual: ",carpeta_moduls)
+
+if carpeta_moduls.name != "08_moduls":
+    carpeta_moduls = carpeta_moduls / "08_moduls"
+if str(carpeta_moduls) not in sys.path:
+    sys.path.insert(0, str(carpeta_moduls))
+
+
+
+
+
 # EXERCICIS (mòduls)
 # Resol cada exercici en aquest fitxer amb els mòduls auxiliars facilitats.
 # Executa des de l'arrel: python 08_moduls/01_moduls_exercicis.py
 ###
+
 
 # Exercici 1 - Bàsic. Magnitud d'una mesura
 # Importa math amb l'àlies matematiques. Calcula el mòdul d'un vector de
