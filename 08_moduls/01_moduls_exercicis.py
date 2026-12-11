@@ -1,11 +1,3 @@
-###
-#
-#
-#
-#
-#
-#
-
 import sys
 from pathlib import Path
 
@@ -20,8 +12,6 @@ if str(carpeta_moduls) not in sys.path:
 
 
 
-
-
 # EXERCICIS (mòduls)
 # Resol cada exercici en aquest fitxer amb els mòduls auxiliars facilitats.
 # Executa des de l'arrel: python 08_moduls/01_moduls_exercicis.py
@@ -29,23 +19,46 @@ if str(carpeta_moduls) not in sys.path:
 
 
 # Exercici 1 - Bàsic. Magnitud d'una mesura
-# Importa math amb l'àlies matematiques. Calcula el mòdul d'un vector de
+# Importa math amb l'àlies matematiques.
+print("exe1:")
+import math as matematiques
+
+#  Calcula el mòdul d'un vector de
 # components x i y amb sqrt(x * x + y * y).
+y = 4.0
+x= 3.0
+print(matematiques.sqrt(x*x + y*y))
 # Entrada: x = 3.0, y = 4.0. Sortida esperada: 5.0.
 # Cas límit: x = 0.0, y = 0.0 ha de donar 0.0.
-x = 3.0
-y = 4.0
-# TODO: escriu les importacions i els càlculs.
 
+
+# TODO: escriu les importacions i els càlculs.
 # Exercici 2 - Bàsic. Conversions reutilitzables
 # Importa conversions amb l'àlies conv i utilitza les seves funcions.
+print("\nex2:")
+import conversions as conv
 # Converteix cada temperatura a kelvins i cada tensió a volts.
 # Entrades següents. Sortides esperades en el mateix ordre:
 # [263.15, 273.15, 298.15] i [0.0, 3.3, 5.0].
 # Amb una llista buida, el resultat corresponent ha de ser [].
 temperatures = [-10.0, 0.0, 25.0]
 tensions_mv = [0, 3300, 5000]
+nueva= []
+
+# convertir a kelvins
+for i in temperatures:
+    nueva.append(conv.celsius_a_kelvin(i))
+print(nueva)
+
+#convertir tensióon en volteos:
+volteos=[]
+for i in tensions_mv:
+    volteos.append(conv.milivolts_a_volts(i))
+print(volteos)
+
 # TODO: obtén i mostra dues llistes amb les conversions.
+
+
 
 # Exercici 3 - Intermedi. Resum d'una xarxa de sensors
 # Importa únicament mitjana del mòdul sensors.
