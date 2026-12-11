@@ -10,27 +10,23 @@ if carpeta_moduls.name != "08_moduls":
 if str(carpeta_moduls) not in sys.path:
     sys.path.insert(0, str(carpeta_moduls))
 
-
-
 # EXERCICIS (mòduls)
 # Resol cada exercici en aquest fitxer amb els mòduls auxiliars facilitats.
 # Executa des de l'arrel: python 08_moduls/01_moduls_exercicis.py
 ###
-
 
 # Exercici 1 - Bàsic. Magnitud d'una mesura
 # Importa math amb l'àlies matematiques.
 print("exe1:")
 import math as matematiques
 
-#  Calcula el mòdul d'un vector de
+# Calcula el mòdul d'un vector de
 # components x i y amb sqrt(x * x + y * y).
 y = 4.0
 x= 3.0
 print(matematiques.sqrt(x*x + y*y))
 # Entrada: x = 3.0, y = 4.0. Sortida esperada: 5.0.
 # Cas límit: x = 0.0, y = 0.0 ha de donar 0.0.
-
 
 # TODO: escriu les importacions i els càlculs.
 # Exercici 2 - Bàsic. Conversions reutilitzables
@@ -59,14 +55,25 @@ print(volteos)
 # TODO: obtén i mostra dues llistes amb les conversions.
 
 
-
 # Exercici 3 - Intermedi. Resum d'una xarxa de sensors
 # Importa únicament mitjana del mòdul sensors.
+print("\nex3:")
+from sensors import mitjana
 # Crea un diccionari de mitjanes amb els mateixos identificadors que dades.
+mitjanes = {
+    "T1": [],
+    "T2": [],
+    "T3": []
+}
 # Sortida esperada: {'T1': 21.0, 'T2': 18.0, 'T3': None}.
 # El mòdul sensors ja defineix el tractament de la llista buida.
 dades = {"T1": [20.0, 22.0], "T2": [18.0], "T3": []}
-# TODO: reutilitza la funció importada per a cada sensor.
+# TODO: reutilitza la funció importada per a cada sensor.´
+for i in dades:
+    print(i)
+
+
+
 
 # Exercici 4 - Repte opcional. Un programa reutilitzable
 # Defineix informe_sensor(nom, lectures) que retorni un diccionari amb
